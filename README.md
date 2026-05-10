@@ -83,11 +83,12 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - Two jumper wire for GPIO outputs (optional, for `someone` / `move` external triggers)
 
 ### Software & Tools
-- **ESP‑IDF v5.4.4** (recommended) or later (v5.x series)  
+- **ESP‑IDF v5.4.4** (recommended) or later  
 - **Python 3.8+** (used by ESP‑IDF build system)
 
 ## Getting Started
 ## ⚙️ Getting Started, Build and Flash
+- Install python 3.8+ and ESP‑IDF v5.4.4
 - Open ESP‑IDF PowerShell or Command Prompt
 <img width="1115" height="628" alt="Screenshot 2026-05-10 131913" src="https://github.com/user-attachments/assets/d9f2d7fa-b9b0-4672-9e0b-d69677974a7c" />
 
