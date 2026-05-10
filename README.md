@@ -86,11 +86,3 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - **ESP‑IDF v5.4.4** (recommended) or later (v5.x series)  
 - **Python 3.8+** (used by ESP‑IDF build system)
 
-### Required ESP‑IDF Components
-All dependencies are bundled in the repository.  
-No manual installation of extra components is needed.  
-The project uses:
-- `esp_radar` (Wi‑Fi CSI radar library)
-- `ws2812_led` (or the built‑in `led_strip` for RGB LED)
-- `cJSON` (already part of IDF)
-- `esp_http_server` (for the web dashboard)
