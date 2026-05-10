@@ -3,6 +3,29 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 
 <img width="1147" height="640" alt="wavesight" src="https://github.com/user-attachments/assets/f3ab63c1-5609-4376-8413-d078138ca28c" />
 
+# Table of Contents
+
+- [Features](#features)
+- [Prerequisites](#prerequisites)
+- [Getting Started](#getting-started)
+  - [Clone the Repository](#clone-the-repository)
+  - [Configure the Project](#configure-the-project)
+  - [Build and Flash](#build-and-flash)
+  - [First Boot](#first-boot)
+- [Web Dashboard Overview](#web-dashboard-overview)
+- [Configuration](#configuration)
+  - [Wi‑Fi Setup](#wi-fi-setup)
+  - [Radar Settings](#radar-settings)
+  - [Auto‑Calibration](#auto-calibration)
+  - [Pin Configuration](#pin-configuration)
+  - [LED Control](#led-control)
+- [Button Functions](#button-functions)
+- [API Endpoints](#api-endpoints)
+- [Hardware Wiring](#hardware-wiring)
+- [Troubleshooting](#troubleshooting)
+- [Contributing](#contributing)
+- [License](#license)
+
 ## ✨ Full Feature List
 
 ### 🧠 Core Radar & Sensing
