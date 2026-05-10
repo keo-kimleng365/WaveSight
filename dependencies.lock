@@ -1,0 +1,17 @@
+dependencies:
+  espressif/cmake_utilities:
+    dependencies: []
+    source:
+      path: C:\Users\ACHERON\Desktop\gg\WaveSight\components\espressif__cmake_utilities
+      type: local
+    version: 0.5.3
+  idf:
+    source:
+      type: idf
+    version: 5.4.4
+direct_dependencies:
+- espressif/cmake_utilities
+- idf
+manifest_hash: c1fba303619d7158f938c9dcea35d48685bb25efa7d2d2a13d1e4791143ca90a
+target: esp32s3
+version: 2.0.0
