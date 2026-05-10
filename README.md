@@ -189,6 +189,26 @@ The physical button (GPIO 0 on most boards, GPIO 8 on ESP32‑C3) works as follo
   - Green – movement detected.
   - White – someone present.
 
+## Auto‑Calibration
+### 📈 Correct calibration
+
+1. **Make sure the room is completely empty** – no people or large moving objects.  
+2. Go to the **Dashboard** (or **Settings → Calibration**).  
+3. Click **“Start Calibration”**.
+   - The LED will start **blinking yellow**.
+   - A countdown timer appears showing the remaining time (60 seconds).
+4. **Wait** until the timer reaches zero. The device automatically:
+   - Stops sampling,
+   - Calculates the optimal **Someone threshold** and **Move threshold** from the background noise,
+   - Saves the new values permanently.
+5. Once finished, the LED stops blinking and the status returns to “Idle”.
+
+> ⚠️ **Important:**
+> - During calibration, **no one should move in the direct line‑of‑sight between the router and the ESP32**. Even walking nearby can skew the background measurement.
+> - For the most accurate results, place the **router and the ESP32 at roughly the same height** (e.g., on the same desk or shelf). Large height differences may reduce detection sensitivity after calibration.
+
+> 🔄 Always run calibration **after** the device has been placed in its final location and connected to the same Wi‑Fi network it will monitor. Moving the router or the ESP32 may require recalibration.
+
 ## Troubleshooting
 ### ⁉️ Troubleshooting
 
