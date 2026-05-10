@@ -16,7 +16,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - [Configuration](#configuration)
 - [Button Functions](#button-functions)
 - [RGB LED indicator](#rgb-led-indicator)
-- [Auto‑Calibration](#auto-calibration)
+- [Auto Calibration](#auto-calibration)
 - [Troubleshooting](#troubleshooting)
 - [Misc](#misc)
 
@@ -190,7 +190,7 @@ The physical button (GPIO 0 on most boards, GPIO 8 on ESP32‑C3) works as follo
   - Green – movement detected.
   - White – someone present.
 
-## Auto‑Calibration
+## Auto Calibration
 ### 📈 Correct calibration
 
 1. **Make sure the room is completely empty** – no people or large moving objects.  
