@@ -117,13 +117,13 @@ idf.py build flash
 ```
 ### 4. First Boot
 
-When no Wi‑Fi credentials are stored, the device will start a SoftAP hotspot:
+When no Wi‑Fi credentials are stored, the device will start a **SoftAP** hotspot:
 
-- SSID: WaveSight
-- Password: configureme
+- **SSID:** `WaveSight`  
+- **Password:** `configureme`
 
-1- Connect your phone or PC to this Wi‑Fi network.
-2- Open a browser and go to http://192.168.4.1
-Log in with:
- - Username: admin
- - Password: admin
+1. Connect your phone or PC to this Wi‑Fi network.
+2. Open a browser and go to **`http://192.168.4.1`**.
+3. Log in with:
+   - **Username:** `admin`
+   - **Password:** `admin`
