@@ -17,6 +17,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - [Button Functions](#button-functions)
 - [RGB LED indicator](#rgb-led-indicator)
 - [Troubleshooting](#troubleshooting)
+- [Misc](#misc)
 
 ## Features
 ## ✨ Full Feature List
@@ -207,3 +208,12 @@ The physical button (GPIO 0 on most boards, GPIO 8 on ESP32‑C3) works as follo
 
 **Stuck in SoftAP mode?**
 - A short button press toggles SoftAP on/off. If the device was in SoftAP, pressing the button will exit it and reboot into station mode.
+
+## Misc
+### 💲 Donation
+
+If you like my work and want to support me, you can send me a donation via crypto:
+
+Ethereum: 0x283D333C14500dDB93aEE219D2AC1ab3a95ADd5E
+
+Tether USDT (TRC20): TPTeQGyVVjK7yk3jXCqXeDZto38jWVU4v8
