@@ -14,17 +14,8 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
   - [4. First Boot](#4-first-boot)
 - [Web Dashboard Overview](#web-dashboard-overview)
 - [Configuration](#configuration)
-  - [Wi‑Fi Setup](#wi-fi-setup)
-  - [Radar Settings](#radar-settings)
-  - [Auto‑Calibration](#auto-calibration)
-  - [Pin Configuration](#pin-configuration)
-  - [LED Control](#led-control)
 - [Button Functions](#button-functions)
-- [API Endpoints](#api-endpoints)
-- [Hardware Wiring](#hardware-wiring)
 - [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Features
 ## ✨ Full Feature List
@@ -176,6 +167,7 @@ the device will start a **SoftAP** hotspot:
 - Change the GPIO pins for the WS2812 LED, someone output, and movement output.
 - Click Save Pins – changes take effect after a reboot.
 
+## Button Functions
 ### 🔘 Button Functions
 
 The physical button (GPIO 0 on most boards, GPIO 8 on ESP32‑C3) works as follows:
@@ -184,3 +176,22 @@ The physical button (GPIO 0 on most boards, GPIO 8 on ESP32‑C3) works as follo
 - Short press (< 3 s)	Toggle SoftAP configuration mode
 - Long press (3‑5 s)	Clear Wi‑Fi credentials and reboot
 - Very long press (> 5 s)	Factory reset (erase all settings) and reboot
+
+## Troubleshooting
+
+**Radar charts show no data?**
+- Ensure the ESP32 is connected to your Wi‑Fi router (not just the SoftAP). The radar analyses the connection to the access point.
+
+**RGB LED not working?**
+- Verify the WS2812 pin in Settings → Pin Configuration matches your hardware. For the ESP32‑S3‑DevKitC‑1, it should be 48.
+  > ❗ **Notice:** Many ESP32 dev boards have a built‑in WS2812 RGB LED.  
+  > you can configure WS2812 on ESP-IDF with `idf.py menuconfig` command, Component config -> WS2812 RGB LED.
+  
+  > or edit sdkconfig file with notepad and change WS2812 LED pin `CONFIG_WS2812_LED_GPIO=`
+
+
+**Can’t access the dashboard after connecting to home Wi‑Fi?**
+- Check the serial monitor for the assigned IP address, or look at your router’s client list.
+
+**Stuck in SoftAP mode?**
+- A short button press toggles SoftAP on/off. If the device was in SoftAP, pressing the button will exit it and reboot into station mode.
