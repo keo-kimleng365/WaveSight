@@ -91,6 +91,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - open ESP‑IDF PowerShell or Command Prompt
 <img width="1115" height="628" alt="Screenshot 2026-05-10 131913" src="https://github.com/user-attachments/assets/d9f2d7fa-b9b0-4672-9e0b-d69677974a7c" />
 
+## Clone the Repository
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/ErfanDL/WaveSight.git
@@ -99,6 +100,7 @@ git clone https://github.com/ErfanDL/WaveSight.git
 ```bash
 cd WaveSight
 ```
+## Configure the Project
 ### 2. Configure the Project
 
 1. **Set the chip target** – pick the command that matches your board:  
@@ -110,6 +112,7 @@ cd WaveSight
    | ESP32‑C3            | `idf.py set-target esp32c3` |
    | ESP32‑S2            | `idf.py set-target esp32s2` |
 
+## Build and Flash
 2. **Build and Flash Firmware**
 - Connect the ESP32 board to the PC using the USB cable then enter below command:
 ```bash
