@@ -86,3 +86,9 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - **ESP‑IDF v5.4.4** (recommended) or later (v5.x series)  
 - **Python 3.8+** (used by ESP‑IDF build system)
 
+## Getting Started
+## ⚙️
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/WaveSight.git
