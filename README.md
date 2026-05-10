@@ -10,11 +10,12 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - [Getting Started](#getting-started)
   - [1. Clone the Repository](#1-clone-the-repository)
   - [2. Configure the Project](#2-configure-the-project)
-  - [3. Build and Flash Firmware](#3-build-and-flash)
+  - [3. Build and Flash Firmware](#3-build-and-flash-firmware)
   - [4. First Boot](#4-first-boot)
 - [Web Dashboard Overview](#web-dashboard-overview)
 - [Configuration](#configuration)
 - [Button Functions](#button-functions)
+- [RGB LED indicator](#rgb-led-indicator)
 - [Troubleshooting](#troubleshooting)
 
 ## Features
@@ -177,7 +178,18 @@ The physical button (GPIO 0 on most boards, GPIO 8 on ESP32‑C3) works as follo
 - Long press (3‑5 s)	Clear Wi‑Fi credentials and reboot
 - Very long press (> 5 s)	Factory reset (erase all settings) and reboot
 
+## RGB LED indicator
+### 💡 LED & Physical Feedback
+- **WS2812 RGB LED** – visual feedback for different states:
+  - Breathing blue – SoftAP/config mode.
+  - Breathing purple – no config.
+  - Breathing red – disconnected / trying to reconnect.
+  - Yellow blink – calibration in progress.
+  - Green – movement detected.
+  - White – someone present.
+
 ## Troubleshooting
+### ⁉️ Troubleshooting
 
 **Radar charts show no data?**
 - Ensure the ESP32 is connected to your Wi‑Fi router (not just the SoftAP). The radar analyses the connection to the access point.
