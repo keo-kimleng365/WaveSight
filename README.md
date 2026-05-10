@@ -71,6 +71,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - **Pin configuration** – change WS2812, someone, and move GPIOs via UI.
 
 ## Prerequisites
+## 🪄 Prerequisites
 ### Hardware
 - **ESP32‑S3** or **ESP32‑C3** board (tested on ESP32‑S3‑DevKitC‑1)
 - Wi‑Fi router (2.4 GHz) – the radar monitors the connection to your access point
