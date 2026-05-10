@@ -133,3 +133,8 @@ the device will start a **SoftAP** hotspot:
 - Click Connect to Wi‑Fi.
 - The device will save the credentials, reboot, and connect to your router.
 - After the reboot, find the device’s new IP (from the serial monitor or your router’s client list), open it in a browser, and log in again – you’re all set 🎉
+
+## Web Dashboard Overview
+
+<img width="1080" height="2400" alt="Screenshot_20260510-150425_Chrome" src="https://github.com/user-attachments/assets/52b91234-d38e-4918-a4fc-a3dd39ffef39" /> <img width="1080" height="2400" alt="Screenshot_20260510-150443_Chrome" src="https://github.com/user-attachments/assets/5443c631-cd18-450c-90f4-b1a5b6e08f28" />
+
