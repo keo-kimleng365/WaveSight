@@ -10,7 +10,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - [Getting Started](#getting-started)
   - [1. Clone the Repository](#1-clone-the-repository)
   - [2. Configure the Project](#2-configure-the-project)
-  - [3. Build and Flash](#3-build-and-flash)
+  - [3. Build and Flash Firmware](#3-build-and-flash)
   - [First Boot](#first-boot)
 - [Web Dashboard Overview](#web-dashboard-overview)
 - [Configuration](#configuration)
