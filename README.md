@@ -95,5 +95,9 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 ```bash
 git clone https://github.com/ErfanDL/WaveSight.git
 ```
+- CD to project
+```bash
+cd WaveSight
+```
 ### 2. Configure the Project
 
