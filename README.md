@@ -77,7 +77,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - Wi‑Fi router (2.4 GHz) – the radar monitors the connection to your access point
 - WS2812 (NeoPixel) RGB LED (optional, for status feedback)
   > ❗ **Notice:** Many ESP32 dev boards have a built‑in WS2812 RGB LED.  
-  > you can configure WS2812 on ESP-IDF with `idf.py menuconfig` command.
+  > you can configure WS2812 on ESP-IDF with `idf.py menuconfig` command, Component config -> WS2812 RGB LED.
   
   > or edit sdkconfig file with notepad and change WS2812 LED pin `CONFIG_WS2812_LED_GPIO=`
 - Two jumper wire for GPIO outputs (optional, for `someone` / `move` external triggers)
