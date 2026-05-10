@@ -150,3 +150,37 @@ the device will start a **SoftAP** hotspot:
   <img width="300" alt="Screenshot 2" src="https://github.com/user-attachments/assets/5443c631-cd18-450c-90f4-b1a5b6e08f28" />
 </div>
 
+## Configuration
+
+### 🛜 Wi‑Fi Setup
+
+- Use the Scan button to see nearby networks.
+- select your Wi-Fi Network, enter its password, and click Connect to Wi‑Fi.
+- The device reboots and joins the selected network.
+
+### 📡 Radar Settings
+
+- Someone Timeout (seconds) – how long after the last movement the system considers the room empty.
+- Move Threshold – jitter value above which movement is detected.
+- Filter Window & Filter Count – moving‑window parameters for noise reduction.
+- Click Save Radar Settings to apply immediately.
+
+### 📈 Auto‑Calibration
+
+- The room must be empty.
+- Click Start Calibration – the system samples for the set duration (default 60 s) and learns the background threshold.
+- The LED blinks yellow during calibration.
+
+### 📍Pin Configuration
+
+- Change the GPIO pins for the WS2812 LED, someone output, and movement output.
+- Click Save Pins – changes take effect after a reboot.
+
+### 🔘 Button Functions
+
+The physical button (GPIO 0 on most boards, GPIO 8 on ESP32‑C3) works as follows:
+
+**Press duration	Action**
+- Short press (< 3 s)	Toggle SoftAP configuration mode
+- Long press (3‑5 s)	Clear Wi‑Fi credentials and reboot
+- Very long press (> 5 s)	Factory reset (erase all settings) and reboot
