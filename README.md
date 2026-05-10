@@ -91,7 +91,6 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - open ESP‑IDF PowerShell or Command Prompt
 <img width="1115" height="628" alt="Screenshot 2026-05-10 131913" src="https://github.com/user-attachments/assets/d9f2d7fa-b9b0-4672-9e0b-d69677974a7c" />
 
-## Clone the Repository
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/ErfanDL/WaveSight.git
