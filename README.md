@@ -118,7 +118,6 @@ idf.py build flash
 ### 4. First Boot
 
 the device will start a **SoftAP** hotspot:
-
 - **SSID:** `WaveSight`  
 - **Password:** `configureme`
 
@@ -130,7 +129,7 @@ the device will start a **SoftAP** hotspot:
      
 📶 Connect to Your Home Router
 
-  Still in Settings, enter your Wi‑Fi SSID and Password.
+  Still in Settings, click on Scan and select your Wi-Fi router and enter Password
   Click Connect to Wi‑Fi.
   The device will save the credentials, reboot, and connect to your router.
 After the reboot, find the device’s new IP (from the serial monitor or your router’s client list), open it in a browser, and log in again – you’re all set 🎉
