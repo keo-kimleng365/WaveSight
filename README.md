@@ -8,9 +8,9 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - [Features](#features)
 - [Prerequisites](#prerequisites)
 - [Getting Started](#getting-started)
-  - [1. Clone the Repository](#clone-the-repository)
-  - [2. Configure the Project](#configure-the-project)
-  - [3. Build and Flash](#build-and-flash)
+  - [1. Clone the Repository](#1-clone-the-repository)
+  - [2. Configure the Project](#2-configure-the-project)
+  - [3. Build and Flash](#3-build-and-flash)
   - [First Boot](#first-boot)
 - [Web Dashboard Overview](#web-dashboard-overview)
 - [Configuration](#configuration)
@@ -111,7 +111,7 @@ cd WaveSight
    | ESP32‑C3            | `idf.py set-target esp32c3` |
    | ESP32‑S2            | `idf.py set-target esp32s2` |
 
-3. **Build and Flash Firmware**
+### 3. Build and Flash Firmware
 - Connect the ESP32 board to the PC using the USB cable then enter the below command:
 ```bash
 idf.py build flash
