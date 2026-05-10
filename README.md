@@ -70,4 +70,22 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - **Wi‑Fi reset** – clears stored credentials only (medium‑long button press).
 - **Pin configuration** – change WS2812, someone, and move GPIOs via UI.
 
+## Prerequisites
+### Hardware
+- **ESP32‑S3** or **ESP32‑C3** board (tested on ESP32‑S3‑DevKitC‑1)
+- Wi‑Fi router (2.4 GHz) – the radar monitors the connection to your access point
+- WS2812 (NeoPixel) RGB LED (optional, for status feedback)
+- Two GPIO outputs (optional, for `someone` / `move` external triggers)
 
+### Software & Tools
+- **ESP‑IDF v5.4.4** (recommended) or later (v5.x series)  
+- **Python 3.8+** (used by ESP‑IDF build system)
+
+### Required ESP‑IDF Components
+All dependencies are bundled in the repository.  
+No manual installation of extra components is needed.  
+The project uses:
+- `esp_radar` (Wi‑Fi CSI radar library)
+- `ws2812_led` (or the built‑in `led_strip` for RGB LED)
+- `cJSON` (already part of IDF)
+- `esp_http_server` (for the web dashboard)
