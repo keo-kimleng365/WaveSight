@@ -114,7 +114,7 @@ cd WaveSight
 
 ## Build and Flash
 2. **Build and Flash Firmware**
-- Connect the ESP32 board to the PC using the USB cable then enter below command:
+- Connect the ESP32 board to the PC using the USB cable then enter the below command:
 ```bash
 idf.py build flash
 ```
