@@ -16,6 +16,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - [Configuration](#configuration)
 - [Button Functions](#button-functions)
 - [RGB LED indicator](#rgb-led-indicator)
+- [Auto‑Calibration](#auto-calibration)
 - [Troubleshooting](#troubleshooting)
 - [Misc](#misc)
 
