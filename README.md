@@ -88,7 +88,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 
 ## Getting Started
 ## ⚙️ Getting Started, Build and Flash
-- open ESP‑IDF PowerShell or Command Prompt
+- Open ESP‑IDF PowerShell or Command Prompt
 <img width="1115" height="628" alt="Screenshot 2026-05-10 131913" src="https://github.com/user-attachments/assets/d9f2d7fa-b9b0-4672-9e0b-d69677974a7c" />
 
 ### 1. Clone the Repository
@@ -119,10 +119,11 @@ idf.py build flash
 
 When no Wi‑Fi credentials are stored, the device will start a SoftAP hotspot:
 
-    SSID: WaveSight
-    Password: configureme
-    Connect your phone or PC to this Wi‑Fi network.
-    Open a browser and go to http://192.168.4.1.
-    Log in with:
-        Username: admin
-        Password: admin
+- SSID: WaveSight
+- Password: configureme
+
+1- Connect your phone or PC to this Wi‑Fi network.
+2- Open a browser and go to http://192.168.4.1
+Log in with:
+ - Username: admin
+ - Password: admin
