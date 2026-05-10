@@ -5,7 +5,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 
 # Table of Contents
 
-- [Features](#features)
+- [✨ Full Feature List](#features)
 - [Prerequisites](#prerequisites)
 - [Getting Started](#getting-started)
   - [Clone the Repository](#clone-the-repository)
@@ -26,7 +26,6 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - [Contributing](#contributing)
 - [License](#license)
 
-## Features
 ## ✨ Full Feature List
 
 ### 🧠 Core Radar & Sensing
