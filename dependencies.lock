@@ -2,7 +2,7 @@ dependencies:
   espressif/cmake_utilities:
     dependencies: []
     source:
-      path: C:\Users\ACHERON\Desktop\gg\WaveSight\components\espressif__cmake_utilities
+      path: /components/espressif__cmake_utilities
       type: local
     version: 0.5.3
   idf:
