@@ -73,7 +73,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 ## Prerequisites
 ## 🪄 Prerequisites Hardware & Software
 ### Hardware
-- **ESP32** or **ESP32‑S3** or **ESP32‑C3**board (tested on ESP32‑S3‑DevKitC‑1)
+- **ESP32** or **ESP32‑S2** or **ESP32‑S3** or **ESP32‑C3** board (tested on ESP32‑S3‑DevKitC‑1)
 - Wi‑Fi router (2.4 GHz) – the radar monitors the connection to your access point
 - WS2812 (NeoPixel) RGB LED (optional, for status feedback)
   > ❗ **Notice:** Many ESP32 dev boards have a built‑in WS2812 RGB LED.  
@@ -95,9 +95,17 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 ```bash
 git clone https://github.com/ErfanDL/WaveSight.git
 ```
-- CD to project
+- CD to cloned git
 ```bash
 cd WaveSight
 ```
 ### 2. Configure the Project
 
+1. **Set the chip target** – pick the command that matches your board:  
+
+   | Your Board          | Command                     |
+   |---------------------|-----------------------------|
+   | ESP32               | `idf.py set-target esp32`   |
+   | ESP32‑S3            | `idf.py set-target esp32s3` |
+   | ESP32‑C3            | `idf.py set-target esp32c3` |
+   | ESP32‑S2            | `idf.py set-target esp32s2` |
