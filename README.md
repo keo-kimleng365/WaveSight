@@ -11,7 +11,7 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
   - [1. Clone the Repository](#1-clone-the-repository)
   - [2. Configure the Project](#2-configure-the-project)
   - [3. Build and Flash Firmware](#3-build-and-flash)
-  - [First Boot](#first-boot)
+  - [4. First Boot](#4-first-boot)
 - [Web Dashboard Overview](#web-dashboard-overview)
 - [Configuration](#configuration)
   - [Wi‑Fi Setup](#wi-fi-setup)
@@ -115,3 +115,14 @@ cd WaveSight
 ```bash
 idf.py build flash
 ```
+### 4. First Boot
+
+When no Wi‑Fi credentials are stored, the device will start a SoftAP hotspot:
+
+    SSID: WaveSight
+    Password: configureme
+    Connect your phone or PC to this Wi‑Fi network.
+    Open a browser and go to http://192.168.4.1.
+    Log in with:
+        Username: admin
+        Password: admin
