@@ -135,6 +135,17 @@ the device will start a **SoftAP** hotspot:
 - After the reboot, find the device’s new IP (from the serial monitor or your router’s client list), open it in a browser, and log in again – you’re all set 🎉
 
 ## Web Dashboard Overview
+### 📷 Screenshots
 
-<img width="1080" height="2400" alt="Screenshot_20260510-150425_Chrome" src="https://github.com/user-attachments/assets/52b91234-d38e-4918-a4fc-a3dd39ffef39" /> <img width="1080" height="2400" alt="Screenshot_20260510-150443_Chrome" src="https://github.com/user-attachments/assets/5443c631-cd18-450c-90f4-b1a5b6e08f28" />
+<div align="center">
+  <img width="400" alt="Untitled-2" src="https://github.com/user-attachments/assets/3148bb95-afc3-4957-b2bc-19dd7d6bb5ab" />&nbsp;&nbsp;&nbsp;
+  <img width="400" alt="Untitled-1" src="https://github.com/user-attachments/assets/e2c99d10-83c1-4bad-a8cc-87c6b5289ad1" />
+</div>
+
+
+### 📱 Mobile UI
+<div align="center">
+  <img width="300" alt="Screenshot 1" src="https://github.com/user-attachments/assets/52b91234-d38e-4918-a4fc-a3dd39ffef39" />&nbsp;&nbsp;&nbsp;
+  <img width="300" alt="Screenshot 2" src="https://github.com/user-attachments/assets/5443c631-cd18-450c-90f4-b1a5b6e08f28" />
+</div>
 
