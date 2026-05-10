@@ -109,3 +109,9 @@ cd WaveSight
    | ESP32‑S3            | `idf.py set-target esp32s3` |
    | ESP32‑C3            | `idf.py set-target esp32c3` |
    | ESP32‑S2            | `idf.py set-target esp32s2` |
+
+2. **Build and Flash Firmware**
+- Connect the ESP32 board to the PC using the USB cable then enter below command:
+```bash
+idf.py build flash
+```
