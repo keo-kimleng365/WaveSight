@@ -87,10 +87,12 @@ ESP32 Wi‑Fi CSI radar for human presence &amp; movement detection. Privacy‑f
 - **Python 3.8+** (used by ESP‑IDF build system)
 
 ## Getting Started
-## ⚙️ Getting Started
+## ⚙️ Getting Started, Build and Flash
+- open ESP‑IDF PowerShell or Command Prompt
+<img width="1115" height="628" alt="Screenshot 2026-05-10 131913" src="https://github.com/user-attachments/assets/d9f2d7fa-b9b0-4672-9e0b-d69677974a7c" />
 ### 1. Clone the Repository
-
 ```bash
-git clone https://github.com/your-username/WaveSight.git
+git clone https://github.com/ErfanDL/WaveSight.git
 ```
-open ESP‑IDF PowerShell or Command Prompt
+### 2. Configure the Project
+
