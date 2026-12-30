@@ -7,6 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - shell: bash
         run: |
+          find . -name idf_component.yml -exec sed -i -E '/^[[:space:]]*(override_path|path):/d' {} +
           . $IDF_PATH/export.sh
           idf.py set-target esp32s3
           idf.py build
