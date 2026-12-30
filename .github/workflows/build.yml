@@ -1,0 +1,18 @@
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: espressif/idf:v5.4.4
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          . $IDF_PATH/export.sh
+          idf.py set-target esp32s3
+          idf.py build
+          cd build
+          esptool.py --chip esp32s3 merge_bin -o wavesight.bin @flash_args
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wavesight
+          path: build/wavesight.bin
